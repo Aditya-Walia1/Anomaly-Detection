@@ -112,7 +112,7 @@ jupyter notebook anomaly_detection.ipynb
 
 **Aditya Walia**  
 🚀 Passionate about **Machine Learning**, **Fintech**, and **Intelligent Anomaly Detection**  
-📬 [Connect with me on LinkedIn](https://www.linkedin.com/in/aditya-walia/)
+📬 [Connect with me on LinkedIn](https:www.linkedin.com/in/aditya-walia-68b93824a)
 
 ---
 
